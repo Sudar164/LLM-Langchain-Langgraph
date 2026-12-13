@@ -1,0 +1,59 @@
+
+SUDAROLI G
+12 B, Soodamani Nagar, Komaralingam, Tiruppur – 642204 | +91 6374573264 | sudaroli224@gmail.com | LinkedIn | GitHub
+SUMMARY
+AI and Data Engineer with hands-on experience building LLM-powered agents using Python, Groq API, MCP, and Microsoft
+Copilot Studio, incorporating guardrails, structured outputs, and human-in-the-loop workflows. Experienced in developing
+metadata-driven ETL pipelines on Microsoft Fabric using PySpark and Spark SQL, and performing end-to-end data migration and
+validation across SQL Server and Oracle.
+WORK EXPERIENCE
+Associate Software Engineer (AI & Data Engineering), GeakMinds — Nov 2025 to Present
+•Build and maintain AI agents in Microsoft Copilot Studio for document analysis and risk classification, using structured (JSON
+schema) outputs, Dataverse, and Power Automate to automate reporting and email delivery for human review.
+•Prototyped AI applications using Groq API, Model Context Protocol (MCP), and AI agents, applying prompt engineering and
+validation guardrails to keep LLM outputs safe and reliable.
+•Part of a 4-person team migrating 150 SSIS packages from SQL Server and Oracle to Microsoft Fabric: analyzed package
+logic and dependencies, then built reusable metadata-driven pipelines and PySpark notebooks to load a Fabric Lakehouse.
+•Converted legacy SQL Server and Oracle queries to Spark SQL and validated every load through source-to-target
+record-count reconciliation, identifying and resolving data mismatches.
+•Work directly with clients to gather requirements, communicate issues, risks, and dependencies, and deliver enhancements
+within agreed timelines.
+Data Engineer Intern, Quantiphi — Mar 2025 to May 2025
+•Built and tested ETL workflows using Informatica IICS and Apache Airflow across GCP, AWS, and Snowflake.
+•Cleaned and preprocessed test datasets with Python (Pandas, NumPy) to maintain data consistency.
+PROJECTS
+QueryPilot AI: MCP-Powered Natural Language to SQL Agent | GitHub
+•Built an analytics agent using Python, Groq API, MCP, and MySQL that converts natural language questions into SQL through
+prompt-engineered, schema-aware generation.
+•Added guardrails for responsible AI: MCP tools limited to read-only query execution and schema discovery, and every
+LLM-generated query passes SQLGlot-based validation that blocks write operations and other unsafe statements before it
+reaches the database.
+•Enforced user-based database access controls for data security, and delivered an interactive Streamlit app so non-technical
+users can query marketing and sales data without writing SQL.
+Claims Evaluation Agent (Microsoft Copilot Studio)
+•Built an AI agent that analyzes uploaded claim PDFs, using Word-based guidelines as a knowledge base to ground its
+evaluation.
+•Used a JSON schema for structured output, retrieved matching claim records from Microsoft Dataverse, and classified claims
+as High, Medium, or Low risk.
+•Added a human-in-the-loop step: Power Automate generates a consolidated PDF report and emails it to the concerned
+authorities to review the agent's flagged claims, cutting manual review effort by 60%.
+Data Migration: SSIS to Microsoft Fabric
+•Analyzed SSIS packages to map ETL logic, dependencies, and migration requirements.
+•Built reusable, metadata-driven Fabric pipelines that load SQL Server and Oracle data into a Lakehouse using metadata
+control tables.
+•Developed PySpark notebooks and replicated SSIS processing workflows in Spark SQL; validated results by comparing source
+and target record counts.
+TECHNICAL SKILLS
+AI & Generative AI: LLM Integration (Groq API, Microsoft Copilot Studio), AI Agents, Model Context Protocol (MCP), Prompt
+Engineering, Structured Outputs (JSON Schema), RAG (working knowledge), Guardrails, Human-in-the-Loop, Responsible AI
+Programming: Python, SQL, Java, C
+Data Engineering: Microsoft Fabric, SSIS, PySpark, Spark SQL
+Exposure (internship): Apache Airflow, Informatica IICS, GCP, AWS, Snowflake, BigQuery
+Databases: MySQL, SQL Server, Oracle, Microsoft Dataverse, Fabric Lakehouse
+Libraries & Tools: Pandas, NumPy, Streamlit, SQLGlot, Power Automate, Power Platform, Power BI, Git, GitHub
+CERTIFICATIONS
+•Microsoft Certified: Fabric Data Engineer Associate (DP-700)
+•Microsoft Certified: Power Platform Fundamentals (PL-900)
+•Google Cloud Certified – Associate Cloud Engineer
+EDUCATION
+Kumaraguru College of Technology, Coimbatore — B.Tech, Information Technology, Apr 2025
